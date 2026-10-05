@@ -16,6 +16,8 @@ int sum( TreeNode*root){
     if(!root)return 0;
     int a = sum(root->left);
     int b = sum(root->right);
+    if( a<0)a=0;
+    if( b<0)b=0;
     ans = max( ans ,root->val+a+b);
     return max( a,b)+root->val;
 }
