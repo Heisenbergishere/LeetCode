@@ -12,16 +12,15 @@
 class Solution {
 public:
 int ans=0;
-int height(TreeNode* node){
+int height( TreeNode* node){
     if( !node)return 0;
     int a = height(node->left);
     int b = height(node->right);
-   ans = max( ans, a+b);
-    return max( a,b)+1;
+    ans = max( ans,a+b);
+    return 1+ max( a,b);
 }
-
     int diameterOfBinaryTree(TreeNode* root) {
-         height(root);
-        return ans;
+       int a =  height(root);
+       return ans;
     }
 };
