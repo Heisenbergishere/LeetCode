@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/Heisenbergishere/LeetCode/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Heisenbergishere/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/Heisenbergishere/LeetCode/tree/master/3903-smallest-stable-index-i) |
+| [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/Heisenbergishere/LeetCode/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
 ## Hash Table
 |  |
 | ------- |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/Heisenbergishere/LeetCode/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 | [1046-last-stone-weight](https://github.com/Heisenbergishere/LeetCode/tree/master/1046-last-stone-weight) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/Heisenbergishere/LeetCode/tree/master/2558-take-gifts-from-the-richest-pile) |
+| [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/Heisenbergishere/LeetCode/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
 ## Quickselect
 |  |
 | ------- |
@@ -448,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/Heisenbergishere/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Heisenbergishere/LeetCode/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Heisenbergishere/LeetCode/tree/master/0785-is-graph-bipartite) |
+| [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/Heisenbergishere/LeetCode/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -489,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Heisenbergishere/LeetCode/tree/master/0994-rotting-oranges) |
 | [1463-cherry-pickup-ii](https://github.com/Heisenbergishere/LeetCode/tree/master/1463-cherry-pickup-ii) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Heisenbergishere/LeetCode/tree/master/1559-detect-cycles-in-2d-grid) |
+| [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/Heisenbergishere/LeetCode/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
 ## Linked List
 |  |
 | ------- |
@@ -674,4 +678,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Heisenbergishere/LeetCode/tree/master/0207-course-schedule) |
+## Shortest Path
+|  |
+| ------- |
+| [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/Heisenbergishere/LeetCode/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
 <!---LeetCode Topics End-->
