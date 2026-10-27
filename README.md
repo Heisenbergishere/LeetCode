@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Heisenbergishere/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Heisenbergishere/LeetCode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Heisenbergishere/LeetCode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/Heisenbergishere/LeetCode/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/Heisenbergishere/LeetCode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Heisenbergishere/LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2101-detonate-the-maximum-bombs](https://github.com/Heisenbergishere/LeetCode/tree/master/2101-detonate-the-maximum-bombs) |
@@ -531,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Heisenbergishere/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/Heisenbergishere/LeetCode/tree/master/1463-cherry-pickup-ii) |
 | [1510-stone-game-iv](https://github.com/Heisenbergishere/LeetCode/tree/master/1510-stone-game-iv) |
+| [1911-maximum-alternating-subsequence-sum](https://github.com/Heisenbergishere/LeetCode/tree/master/1911-maximum-alternating-subsequence-sum) |
 ## Matrix
 |  |
 | ------- |
