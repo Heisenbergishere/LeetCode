@@ -224,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Heisenbergishere/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/Heisenbergishere/LeetCode/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/Heisenbergishere/LeetCode/tree/master/0049-group-anagrams) |
+| [0065-valid-number](https://github.com/Heisenbergishere/LeetCode/tree/master/0065-valid-number) |
 | [0079-word-search](https://github.com/Heisenbergishere/LeetCode/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/Heisenbergishere/LeetCode/tree/master/0091-decode-ways) |
 | [0242-valid-anagram](https://github.com/Heisenbergishere/LeetCode/tree/master/0242-valid-anagram) |
