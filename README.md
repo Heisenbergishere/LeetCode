@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Heisenbergishere/LeetCode/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/Heisenbergishere/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Heisenbergishere/LeetCode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/Heisenbergishere/LeetCode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Heisenbergishere/LeetCode/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Heisenbergishere/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/Heisenbergishere/LeetCode/tree/master/0088-merge-sorted-array) |
@@ -346,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Heisenbergishere/LeetCode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Heisenbergishere/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Heisenbergishere/LeetCode/tree/master/0137-single-number-ii) |
 | [0201-bitwise-and-of-numbers-range](https://github.com/Heisenbergishere/LeetCode/tree/master/0201-bitwise-and-of-numbers-range) |
@@ -645,6 +647,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Heisenbergishere/LeetCode/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/Heisenbergishere/LeetCode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Heisenbergishere/LeetCode/tree/master/0079-word-search) |
 | [0980-unique-paths-iii](https://github.com/Heisenbergishere/LeetCode/tree/master/0980-unique-paths-iii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Heisenbergishere/LeetCode/tree/master/3348-smallest-divisible-digit-product-ii) |
