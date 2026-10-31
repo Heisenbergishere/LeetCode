@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Heisenbergishere/LeetCode/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/Heisenbergishere/LeetCode/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Heisenbergishere/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/Heisenbergishere/LeetCode/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/Heisenbergishere/LeetCode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Heisenbergishere/LeetCode/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/Heisenbergishere/LeetCode/tree/master/0063-unique-paths-ii) |
@@ -651,6 +652,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Heisenbergishere/LeetCode/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/Heisenbergishere/LeetCode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/Heisenbergishere/LeetCode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Heisenbergishere/LeetCode/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Heisenbergishere/LeetCode/tree/master/0090-subsets-ii) |
