@@ -1,7 +1,7 @@
 class Solution {
 public:
     int maxSubArray(vector<int>& nums) {
-        int ans  = *min_element(nums.begin(),nums.end());
+        int ans  =INT_MIN;
         int csum=0;
         for( int x : nums){
             csum+=x;
