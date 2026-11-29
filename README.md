@@ -554,6 +554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/Heisenbergishere/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Heisenbergishere/LeetCode/tree/master/1267-count-servers-that-communicate) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/Heisenbergishere/LeetCode/tree/master/1559-detect-cycles-in-2d-grid) |
+| [2076-process-restricted-friend-requests](https://github.com/Heisenbergishere/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Heisenbergishere/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Graph Theory
 |  |
@@ -562,6 +563,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/Heisenbergishere/LeetCode/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Heisenbergishere/LeetCode/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/Heisenbergishere/LeetCode/tree/master/0785-is-graph-bipartite) |
+| [2076-process-restricted-friend-requests](https://github.com/Heisenbergishere/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 | [2101-detonate-the-maximum-bombs](https://github.com/Heisenbergishere/LeetCode/tree/master/2101-detonate-the-maximum-bombs) |
 | [4046-minimum-cost-path-with-at-most-k-turns](https://github.com/Heisenbergishere/LeetCode/tree/master/4046-minimum-cost-path-with-at-most-k-turns) |
 ## Dynamic Programming
